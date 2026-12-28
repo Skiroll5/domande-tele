@@ -1,4 +1,4 @@
-# Quiz — Fondamenti di Telecomunicazioni
+# La Supposta Monella per il 30 in Pagella — Fondamenti di Telecomunicazioni
 
 ![Skibidi](./skibidi.jpeg)
 
