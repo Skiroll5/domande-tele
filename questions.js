@@ -2,7 +2,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 1,
     topic: "Segnali e Fourier",
-    sessions: "19 Feb 2019; 23 Feb 2017; Riepilogo",
+    sessions: "19 Feb 2019; 23 Feb 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Una funzione x(t), continua o discreta nei valori, periodica di periodo T, NON può essere rappresentata da:",
     options: [
@@ -16,7 +16,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 2,
     topic: "Segnali e Fourier",
-    sessions: "24 Gen 2019; 19 Lug 2017; 22 Giu 2017; Riepilogo",
+    sessions: "24 Gen 2019; 19 Lug 2017; 22 Giu 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "La funzione x(t) è a potenza finita e quindi:",
     options: [
@@ -30,7 +30,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 3,
     topic: "Segnali e Fourier",
-    sessions: "19 Feb 2019; 19 Lug 2017; Riepilogo",
+    sessions: "19 Feb 2019; 19 Lug 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Spettro di energia e funzione di autocorrelazione sono legate tra di loro, a meno di una costante moltiplicativa, da:",
     options: [
@@ -44,7 +44,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 4,
     topic: "Processi Stocastici",
-    sessions: "8 Sett 2021; 11 Apr 2017; 14 Sett 2017; 26 Gen 2017; Riepilogo",
+    sessions: "8 Sett 2021; 11 Apr 2017; 14 Sett 2017; 26 Gen 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Per avere la conoscenza completa dal punto di vista energetico di una funzione aleatoria occorre conoscere:",
     options: [
@@ -58,7 +58,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 5,
     topic: "Processi Stocastici",
-    sessions: "16 Lug 2019; 24 Gen 2019; 23 Feb 2017; Riepilogo",
+    sessions: "16 Lug 2019; 24 Gen 2019; 23 Feb 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "La stazionarietà di un processo stocastico è condizione ________ affinché il processo sia ergodico:",
     options: [
@@ -72,7 +72,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 6,
     topic: "Filtri",
-    sessions: "20 Lug 2021; 22 Giu 2017; 23 Feb 2017; Riepilogo",
+    sessions: "20 Lug 2021; 22 Giu 2017; 23 Feb 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un filtro elettrico ricorrente ha una funzione di trasferimento con:",
     options: [
@@ -86,7 +86,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 7,
     topic: "Filtri",
-    sessions: "Riepilogo",
+    sessions: "file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un filtro puramente ricorrente ha una funzione di trasferimento con:",
     options: [
@@ -100,7 +100,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 8,
     topic: "Filtri",
-    sessions: "Riepilogo",
+    sessions: "file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un filtro trasversale presenta:",
     options: [
@@ -114,7 +114,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 9,
     topic: "Nyquist e ISI",
-    sessions: "16 Lug 2019; 20 Lug 2021; Riepilogo",
+    sessions: "16 Lug 2019; 20 Lug 2021; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "La banda di Nyquist è:",
     options: [
@@ -128,7 +128,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 10,
     topic: "Nyquist e ISI",
-    sessions: "Riepilogo",
+    sessions: "file Domande esame telecomunicazioni.pdf",
     type: "recall",
     question: "Il criterio di Nyquist enuncia una condizione per:",
     expectedAnswer: "annullare l'interferenza intersimbolo",
@@ -137,7 +137,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 11,
     topic: "Modulazioni",
-    sessions: "Riepilogo",
+    sessions: "file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un'oscillazione modulata è un segnale passa-banda:",
     options: [
@@ -150,7 +150,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 12,
     topic: "Modulazioni",
-    sessions: "16 Lug 2019; 19 Feb 2019; 20 Lug 2021; 14 Sett 2017; 19 Lug 2017; Riepilogo",
+    sessions: "16 Lug 2019; 19 Feb 2019; 20 Lug 2021; 14 Sett 2017; 19 Lug 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "L'oscillazione AM viene anche chiamata:",
     options: [
@@ -165,7 +165,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 13,
     topic: "Modulazioni",
-    sessions: "22 Giu 2017; Foto; Riepilogo",
+    sessions: "22 Giu 2017; Foto; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un'oscillazione modulata a prodotto ha uno spettro di ampiezza che è:",
     options: [
@@ -179,7 +179,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 14,
     topic: "Modulazioni",
-    sessions: "24 Gen 2019; 14 Sett 2017; 23 Feb 2017; Riepilogo",
+    sessions: "24 Gen 2019; 14 Sett 2017; 23 Feb 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "La simmetria dello spettro di ampiezza e l'antisimmetria di quello di fase sono condizione necessaria e sufficiente perché:",
     options: [
@@ -193,7 +193,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 15,
     topic: "Modulazioni",
-    sessions: "22 Giu 2021; Riepilogo",
+    sessions: "22 Giu 2021; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "La conversione di frequenza è una modulazione di tipo:",
     options: [
@@ -208,7 +208,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 16,
     topic: "Modulazioni",
-    sessions: "26 Gen 2017; Foto; Riepilogo",
+    sessions: "26 Gen 2017; Foto; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "La modulazione SSB-SC è sinonimo di:",
     options: [
@@ -222,7 +222,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 17,
     topic: "Demodulazione",
-    sessions: "4 Nov 2021; 22 Giu 2021; 11 Apr 2017; Riepilogo",
+    sessions: "4 Nov 2021; 22 Giu 2021; 11 Apr 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un demodulatore coerente:",
     options: [
@@ -236,7 +236,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 18,
     topic: "Demodulazione",
-    sessions: "Riepilogo",
+    sessions: "file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un demodulatore non coerente:",
     options: [
@@ -250,7 +250,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 19,
     topic: "Modulazioni d'Angolo",
-    sessions: "8 Sett 2021; 11 Apr 2017; 14 Sett 2017; 26 Gen 2017; Riepilogo",
+    sessions: "8 Sett 2021; 11 Apr 2017; 14 Sett 2017; 26 Gen 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un modulatore PM diventa un modulatore FM:",
     options: [
@@ -264,7 +264,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 20,
     topic: "Modulazioni d'Angolo",
-    sessions: "22 Giu 2021; Riepilogo",
+    sessions: "22 Giu 2021; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un modulatore di fase si ottiene da un modulatore di frequenza:",
     options: [
@@ -278,7 +278,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 21,
     topic: "Modulazioni d'Angolo",
-    sessions: "Riepilogo",
+    sessions: "file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un modulatore FM diventa un modulatore PM:",
     options: [
@@ -292,7 +292,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 22,
     topic: "Modulazioni d'Angolo",
-    sessions: "24 Gen 2019; 20 Lug 2021; 19 Lug 2017; 22 Giu 2017; Riepilogo",
+    sessions: "24 Gen 2019; 20 Lug 2021; 19 Lug 2017; 22 Giu 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "La formula di Carson esprime:",
     options: [
@@ -306,7 +306,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 23,
     topic: "Modulazioni d'Angolo",
-    sessions: "14 Sett 2017; Riepilogo",
+    sessions: "14 Sett 2017; file Domande esame telecomunicazioni.pdf",
     type: "recall",
     question: "Scrivere l'espressione della Formula di Carson:",
     expectedAnswer: "Bω = 2(Δωmax + ωm) con Δωmax = max|Δω(t)|  (in frequenza: B = 2(Δfmax + fm))",
@@ -315,7 +315,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 24,
     topic: "Codici",
-    sessions: "16 Lug 2019; 11 Apr 2017; 19 Lug 2017; Riepilogo",
+    sessions: "16 Lug 2019; 11 Apr 2017; 19 Lug 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Un codice si dice sistematico se:",
     options: [
@@ -329,7 +329,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 25,
     topic: "Reti e ISO-OSI",
-    sessions: "24 Gen 2019; Riepilogo",
+    sessions: "24 Gen 2019; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Lo strato 4 del modello ISO-OSI è:",
     options: [
@@ -344,7 +344,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 26,
     topic: "Reti e ISO-OSI",
-    sessions: "26 Gen 2017; Riepilogo",
+    sessions: "26 Gen 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Lo strato 5 del modello ISO-OSI è:",
     options: [
@@ -359,7 +359,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 27,
     topic: "Reti e Protocolli",
-    sessions: "4 Nov 2021; 22 Giu 2017; Riepilogo",
+    sessions: "4 Nov 2021; 22 Giu 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Il parametro a nelle reti di telecomunicazioni può generare problemi di comunicazioni quando è:",
     options: [
@@ -373,7 +373,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 28,
     topic: "Reti e Protocolli",
-    sessions: "22 Giu 2021; 23 Feb 2017; Riepilogo",
+    sessions: "22 Giu 2021; 23 Feb 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Le prestazioni delle reti possono essere compromesse quando il rapporto tra il tempo di propagazione e il tempo di trasmissione è:",
     options: [
@@ -387,7 +387,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 29,
     topic: "Accesso Multiplo",
-    sessions: "26 Gen 2017; Riepilogo",
+    sessions: "26 Gen 2017; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Il protocollo di accesso multiplo Slotted ALOHA ha un valore massimo di throughput normalizzato pari a:",
     options: [
@@ -401,7 +401,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 30,
     topic: "Accesso Multiplo",
-    sessions: "Riepilogo",
+    sessions: "file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Il throughput normalizzato dello Slotted ALOHA è:",
     options: [
@@ -415,7 +415,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 31,
     topic: "Accesso Multiplo",
-    sessions: "4 Nov 2021; 19 Feb 2019; Riepilogo",
+    sessions: "4 Nov 2021; 19 Feb 2019; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Il ritardo che un pacchetto subisce in un sistema TDMA rispetto a un sistema FDMA è:",
     options: [
@@ -429,7 +429,7 @@ window.QUIZ_QUESTIONS = [
   {
     id: 32,
     topic: "Accesso Multiplo",
-    sessions: "Foto; Riepilogo",
+    sessions: "Foto; file Domande esame telecomunicazioni.pdf",
     type: "mcq",
     question: "Dal punto di vista della velocità di trasmissione, la tecnica FDMA rispetto alla TDMA è:",
     options: [
