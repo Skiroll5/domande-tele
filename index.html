@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz — Fondamenti di Telecomunicazioni</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-header">
+      <div class="brand">
+        <p class="eyebrow">Fondamenti di Telecomunicazioni</p>
+        <h1>Quiz a Scelta Multipla</h1>
+      </div>
+      <div class="global-stats" aria-label="Statistiche complessive">
+        <div class="stat-pill">
+          <span class="stat-label">Risposte</span>
+          <strong id="stat-total-attempts">0</strong>
+        </div>
+        <div class="stat-pill stat-pill--ok">
+          <span class="stat-label">Precisione</span>
+          <strong id="stat-accuracy">—</strong>
+        </div>
+        <div class="stat-pill stat-pill--err">
+          <span class="stat-label">Errori totali</span>
+          <strong id="stat-total-errors">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tab-bar" role="tablist" aria-label="Sezioni dell'applicazione">
+      <button
+        id="tab-quiz"
+        class="tab-btn is-active"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-quiz"
+        data-tab="quiz"
+      >
+        Quiz
+      </button>
+      <button
+        id="tab-most-wrong"
+        class="tab-btn"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-most-wrong"
+        data-tab="most-wrong"
+      >
+        Più sbagliate
+        <span id="badge-most-wrong" class="tab-badge" hidden>0</span>
+      </button>
+      <button
+        id="tab-history"
+        class="tab-btn"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-history"
+        data-tab="history"
+      >
+        Storico errori
+        <span id="badge-history" class="tab-badge" hidden>0</span>
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <!-- PANEL: QUIZ -->
+      <section
+        id="panel-quiz"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-quiz"
+      >
+        <div class="quiz-toolbar">
+          <div class="mode-group" role="group" aria-label="Modalità di allenamento">
+            <button id="mode-all" class="mode-chip is-active" type="button" data-mode="all">
+              Tutte (32)
+            </button>
+            <button id="mode-mistakes" class="mode-chip" type="button" data-mode="mistakes">
+              Solo con errori (<span id="mistakes-count-inline">0</span>)
+            </button>
+          </div>
+          <div class="toolbar-actions">
+            <button id="btn-reshuffle" class="btn btn-ghost btn-sm" type="button">
+              Nuovo ordine casuale
+            </button>
+          </div>
+        </div>
+
+        <div class="progress-wrap" aria-label="Avanzamento sessione">
+          <div class="progress-meta">
+            <span id="progress-label">Domanda 1 di 32</span>
+            <span class="session-score">
+              <span class="score-ok" id="session-ok">0 giuste</span>
+              <span aria-hidden="true">·</span>
+              <span class="score-err" id="session-err">0 sbagliate</span>
+            </span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="32" aria-valuenow="1" id="progress-bar-wrap">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <article id="quiz-card" class="card quiz-card" aria-live="polite">
+          <!-- Populated by app.js -->
+        </article>
+
+        <p class="keyboard-hint">
+          Scorciatoie: <kbd>1</kbd>–<kbd>4</kbd> scegli risposta · <kbd>Invio</kbd> prossima domanda
+        </p>
+      </section>
+
+      <!-- PANEL: MOST WRONG -->
+      <section
+        id="panel-most-wrong"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-most-wrong"
+        hidden
+      >
+        <div class="section-header">
+          <div>
+            <h2>Domande con più errori</h2>
+            <p class="section-subtitle">Ordinate dal numero più alto di errori commessi in tutte le sessioni.</p>
+          </div>
+          <div class="section-actions">
+            <button id="btn-practice-mistakes" class="btn btn-primary" type="button" disabled>
+              Allenati su queste in ordine casuale
+            </button>
+          </div>
+        </div>
+        <div id="most-wrong-list" class="stack-list"></div>
+      </section>
+
+      <!-- PANEL: HISTORY -->
+      <section
+        id="panel-history"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-history"
+        hidden
+      >
+        <div class="section-header">
+          <div>
+            <h2>Storico errori</h2>
+            <p class="section-subtitle">Registro cronologico salvato in <code>localStorage</code> di tutte le risposte sbagliate.</p>
+          </div>
+          <div class="section-actions">
+            <button id="btn-reset-history" class="btn btn-danger-outline" type="button">
+              Azzera storico
+            </button>
+          </div>
+        </div>
+
+        <div id="reset-confirm-bar" class="confirm-bar" role="alert" hidden>
+          <span>Vuoi eliminare definitivamente tutto lo storico e le statistiche salvate?</span>
+          <div class="confirm-actions">
+            <button id="btn-confirm-reset" class="btn btn-danger btn-sm" type="button">Sì, azzera tutto</button>
+            <button id="btn-cancel-reset" class="btn btn-ghost btn-sm" type="button">Annulla</button>
+          </div>
+        </div>
+
+        <div id="history-list" class="stack-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
